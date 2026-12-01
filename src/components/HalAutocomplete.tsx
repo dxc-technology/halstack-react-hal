@@ -1,4 +1,4 @@
-import React from "react";
+import React, { JSX } from "react";
 import { DxcTextInput } from "@dxc-technology/halstack-react";
 import { HalApiCaller } from "@dxc-technology/halstack-client";
 import { HalAutocompleteProps } from "./types";
