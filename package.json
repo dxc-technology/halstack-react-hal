@@ -57,6 +57,6 @@
     "esbuild": "0.28.1",
     "glob": "14.0.6",
     "test-exclude": "^8.0.0",
-    "minimatch": "^11.0.12"
+    "minimatch": "^11.0.31"
   }
 }
